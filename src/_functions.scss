@@ -8,6 +8,10 @@
 @use "@sass-collective/strip-unit";
 
 ///
+/// Convert pixel values to `em` against a context, given as the last argument.
+///
+/// Unitless numbers are treated as pixels; keywords, colors and `0` pass through untouched.
+///
 /// @example - scss
 ///   .foo {
 ///     font-size: em.convert(16px, 16px);
@@ -38,8 +42,13 @@
 ///     border: 0.0625em solid darkcyan;
 ///   }
 ///
-/// @param {arglist} $values - List of values.
-///     Be careful, the last element must be the `em` context, a {number} in pixel.
+/// @param {arglist} $values - Values to convert; the last one is the `em` context, a number in `px` or unitless.
+///
+/// @return {list} The values converted to `em`.
+///
+/// @see {function} strip-unit.strip
+///
+/// @access public
 ///
 @function convert($values...) {
     $result: ();

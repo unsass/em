@@ -6,6 +6,8 @@
 @use "./functions";
 
 ///
+/// Emit a declaration whose value is converted to `em`.
+///
 /// @example - scss
 ///   .foo {
 ///     @include em.declaration(font-size, 16px, 16px);
@@ -36,8 +38,15 @@
 ///     border: 0.0625em solid darkcyan;
 ///   }
 ///
+/// @param {string} $property - CSS property name.
+/// @param {*} $value - Pixel value(s) to convert.
+/// @param {number} $context - The `em` context, in `px` or unitless.
+/// @param {boolean} $important [false] - Append `!important` when `true`.
+///
 /// @see {mixin} css.declaration
 /// @see {function} functions.convert
+///
+/// @access public
 ///
 @mixin declaration($property, $value, $context, $important: false) {
     @include css.declaration($property, functions.convert($value, $context), $important);
