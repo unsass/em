@@ -77,8 +77,9 @@
         @if meta.type-of($value) == "number" and $value != 0 {
             $result: list.append($result, math.div($value, $context) * 1em);
         } @else if meta.type-of($value) == "list" {
+            $value-separator: list.separator($value);
             $value: list.append($value, $context);
-            $result: list.append($result, convert($value...), $separator);
+            $result: list.append($result, list.join((), convert($value...), $value-separator), $separator);
         } @else {
             $result: list.append($result, $value);
         }
