@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.6.1](https://github.com/unsass/em/compare/v2.6.0...v2.6.1) (2026-12-16)
+
+### Bug Fixes
+
+* **functions:** keep commas in a list of single values ([4ee9bfd](https://github.com/unsass/em/commit/4ee9bfd290f11a0c05cd47a04366630923ff376a))
+
 ## [2.6.0](https://github.com/unsass/em/compare/v2.5.0...v2.6.0) (2026-09-19)
 
 ### Dependencies
