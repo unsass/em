@@ -12,32 +12,32 @@
 ///
 /// Unitless numbers are treated as pixels; keywords, colors and `0` pass through untouched.
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     font-size: em.convert(16px, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     font-size: 1em;
 ///   }
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     margin: em.convert(16px 20px, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     margin: 1em 1.25em;
 ///   }
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     border: em.convert(1px solid darkcyan, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     border: 0.0625em solid darkcyan;
 ///   }
@@ -46,7 +46,10 @@
 ///
 /// @return {list} The values converted to `em`.
 ///
-/// @see {function} strip-unit.strip
+/// @throw Context value missing for `em` conversion.
+/// @throw Invalid type for context value. Choose a number type instead.
+/// @throw Invalid unit on the context value. Choose value with `px` unit instead or without unit.
+/// @throw Invalid unit on value. Choose value with `px` unit instead or without unit.
 ///
 /// @access public
 ///

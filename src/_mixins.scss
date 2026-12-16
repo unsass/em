@@ -8,32 +8,32 @@
 ///
 /// Emit a declaration whose value is converted to `em`.
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     @include em.declaration(font-size, 16px, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     font-size: 1em;
 ///   }
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     @include em.declaration(margin, 16px 20px, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     margin: 1em 1.25em;
 ///   }
 ///
-/// @example - scss
+/// @example scss
 ///   .foo {
 ///     @include em.declaration(border, 1px solid darkcyan, 16px);
 ///   }
 ///
-/// @example - css
+/// @example css
 ///   .foo {
 ///     border: 0.0625em solid darkcyan;
 ///   }
@@ -43,8 +43,9 @@
 /// @param {number} $context - The `em` context, in `px` or unitless.
 /// @param {boolean} $important [false] - Append `!important` when `true`.
 ///
-/// @see {mixin} css.declaration
-/// @see {function} functions.convert
+/// @see {function} convert
+///
+/// @link https://unsass.dev/css/mixins#declaration-property-value-important
 ///
 /// @access public
 ///
